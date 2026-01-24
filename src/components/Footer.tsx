@@ -5,9 +5,9 @@ import dsceLogo from '../assets/dsce.png';
 
 const Footer: React.FC = () => {
     return (
-        <footer className="bg-black text-white py-12 border-t-4 border-black">
+        <footer className="bg-black text-white py-8 md:py-12 border-t-4 border-black">
             <div className="container mx-auto px-4">
-                <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8 md:mb-12">
                     {/* Column 1: Logos & Org Info */}
                     <div className="space-y-6">
                         <div className="flex items-center gap-4">

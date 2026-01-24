@@ -49,7 +49,7 @@ const Schedule: React.FC = () => {
             <div className="container mx-auto px-4">
                 {/* Neobrutalist Title */}
                 <div className="text-center mb-12">
-                    <h2 className="inline-block text-4xl md:text-7xl font-black uppercase tracking-tighter">
+                    <h2 className="inline-block text-3xl md:text-7xl font-black uppercase tracking-tighter">
                         <span className="bg-[#FEF08A] px-6 py-3 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block transform -rotate-2 hover:rotate-0 transition-transform">
                             Hackathon
                         </span>

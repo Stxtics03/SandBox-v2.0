@@ -15,10 +15,10 @@ const Venue: React.FC = () => {
                 </div>
 
                 {/* Main Content Box */}
-                <div className="bg-white border-4 border-black shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] p-6 md:p-8 flex flex-col lg:flex-row gap-8">
+                <div className="bg-white border-4 border-black shadow-[12px_12px_0px_0px_rgba(0,0,0,1)] p-4 md:p-8 flex flex-col lg:flex-row gap-8">
 
                     {/* Map Area */}
-                    <div className="w-full lg:w-1/2 min-h-[400px] border-4 border-black relative">
+                    <div className="w-full lg:w-1/2 min-h-[300px] md:min-h-[400px] border-4 border-black relative">
                         {/* Placeholder for Map - Using an iframe for real Google Maps would be better, but image for now as per request/screenshot */}
                         <iframe
                             src="https://maps.google.com/maps?width=100%25&height=600&hl=en&q=Dayananda%20Sagar%20College%20of%20Engineering%20Bengaluru&t=&z=15&ie=UTF8&iwloc=B&output=embed"

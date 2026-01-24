@@ -85,5 +85,5 @@ body {
 }
 
 .section-title {
-  @apply text-4xl md:text-6xl font-black uppercase mb-12 border-b-4 border-black inline-block pr-6 tracking-tighter;
+  @apply text-3xl md:text-5xl font-black uppercase mb-8 md:mb-12 border-b-4 border-black inline-block pr-6 tracking-tighter;
 }

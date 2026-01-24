@@ -17,7 +17,7 @@ const Navbar: React.FC = () => {
     <nav className="fixed top-0 left-0 w-full z-50 bg-[#fffbeb] border-b-4 border-black font-bold">
       <div className="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
         <a href="#" className="block hover:opacity-80 transition-opacity duration-200">
-          <img src={logo} alt="Sandbox Logo" className="h-16 w-auto" />
+          <img src={logo} alt="Sandbox Logo" className="h-12 md:h-14 w-auto" />
         </a>
 
         {/* Desktop Menu */}
