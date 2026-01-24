@@ -1,5 +1,6 @@
 import React from 'react';
 import { ArrowRight, Terminal } from 'lucide-react';
+import logo from '../assets/logo.png';
 
 const Hero: React.FC = () => {
     return (
@@ -14,7 +15,7 @@ const Hero: React.FC = () => {
 
                 <div className="flex justify-center mb-8">
                     <img
-                        src="/src/assets/logo.png"
+                        src={logo}
                         alt="Sandbox Logo"
                         className="w-full max-w-sm md:max-w-lg border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:rotate-1 transition-transform duration-200"
                     />
