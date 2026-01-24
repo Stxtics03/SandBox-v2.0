@@ -1,0 +1,46 @@
+import React from 'react';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Tracks from './components/Tracks';
+import Schedule from './components/Schedule';
+import FAQ from './components/FAQ';
+import Venue from './components/Venue';
+import Footer from './components/Footer';
+
+const App: React.FC = () => {
+  return (
+    <div className="min-h-screen bg-[#fffbeb] relative">
+      {/* Left Pixel Border Strip */}
+      <div className="fixed top-0 left-0 h-full w-8 z-50 hidden lg:flex flex-row">
+        <div className="w-1/4 bg-black h-full"></div>
+        <div className="w-3/4 pixel-border-strip h-full border-r-4 border-black"></div>
+      </div>
+
+      {/* Right Pixel Border Strip */}
+      <div className="fixed top-0 right-0 h-full w-8 z-50 hidden lg:flex flex-row-reverse">
+        <div className="w-1/4 bg-black h-full"></div>
+        <div className="w-3/4 pixel-border-strip h-full border-l-4 border-black"></div>
+      </div>
+
+      {/* Main Content Wrapper to prevent overlap */}
+      <div className="lg:mx-8">
+        <Navbar />
+        <main>
+          <Hero />
+          <About />
+          <Tracks />
+          <Schedule />
+          {/* Blue Pixelated Banner */}
+          <div className="pixel-bg-blue py-8 border-y-6 border-black mt-20"></div>
+          <FAQ />
+          <div className="w-full border-y-6 border-black mt-20 pixel-bg-yellow py-8"></div>
+          <Venue />
+        </main>
+        <Footer />
+      </div>
+    </div>
+  );
+};
+
+export default App;
