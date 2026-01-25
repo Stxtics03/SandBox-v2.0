@@ -122,7 +122,7 @@ const Venue: React.FC = () => {
                                 <div className="border-2 border-black p-4 hover:bg-gray-50 transition-colors">
                                     <h5 className="font-black text-lg mb-1">Kanishk Singh</h5>
                                     <p className="font-medium flex items-center gap-2">
-                                        <span className="font-bold">Phone:</span> +91 83181 69851
+                                        <span className="font-bold">Phone:</span> +91 83181 69685
                                     </p>
                                 </div>
                             </div>
