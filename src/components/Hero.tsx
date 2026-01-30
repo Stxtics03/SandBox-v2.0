@@ -1,5 +1,4 @@
 import React from 'react';
-import { ArrowRight, Terminal } from 'lucide-react';
 import logo from '../assets/logo.png';
 
 const Hero: React.FC = () => {
@@ -27,12 +26,96 @@ const Hero: React.FC = () => {
                 </p>
 
                 <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
-                    <a href="#register" className="neo-button text-xl px-8 py-3 bg-[#5CE1E6] flex items-center gap-2">
-                        Register Now <ArrowRight strokeWidth={3} size={20} />
-                    </a>
-                    <a href="#discord" className="neo-button text-xl px-8 py-3 bg-white flex items-center gap-2">
-                        Join Discord <Terminal strokeWidth={3} size={20} />
-                    </a>
+                    {/* Apply with Devfolio - with cursive text and arrow */}
+                    <div className="relative flex flex-col items-center">
+                        {/* Cursive text + arrow above button */}
+                        <div className="flex items-end gap-1 mb-1">
+                            <span
+                                className="text-xl md:text-2xl transform -rotate-3"
+                                style={{ fontFamily: "'Caveat', cursive" }}
+                            >
+                                Apply with
+                            </span>
+                            {/* Curved arrow pointing down */}
+                            <svg
+                                className="w-8 h-8 transform translate-y-1"
+                                viewBox="0 0 40 40"
+                                fill="none"
+                            >
+                                <path
+                                    d="M8 8 Q 30 5, 28 25"
+                                    stroke="black"
+                                    strokeWidth="2.5"
+                                    fill="none"
+                                    strokeLinecap="round"
+                                />
+                                <path
+                                    d="M22 22 L 28 27 L 33 20"
+                                    stroke="black"
+                                    strokeWidth="2.5"
+                                    fill="none"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                />
+                            </svg>
+                        </div>
+
+                        {/* Black Devfolio button */}
+                        <a
+                            href="https://org.devfolio.co/aegis-sandbox-v"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="neo-button px-6 py-3 bg-black flex items-center justify-center hover:bg-gray-800 transition-colors h-14 md:h-16"
+                        >
+                            <img src="/Devfolio_Logo-Black.png" alt="Devfolio" className="h-7 md:h-9 brightness-0 invert" />
+                        </a>
+                    </div>
+
+                    {/* Join Discord - with cursive text and arrow */}
+                    <div className="relative flex flex-col items-center">
+                        {/* Cursive text + arrow above button (arrow from right to left) */}
+                        <div className="flex items-end gap-1 mb-1">
+                            {/* Curved arrow pointing down-left */}
+                            <svg
+                                className="w-8 h-8 transform translate-y-1 scale-x-[-1]"
+                                viewBox="0 0 40 40"
+                                fill="none"
+                            >
+                                <path
+                                    d="M8 8 Q 30 5, 28 25"
+                                    stroke="black"
+                                    strokeWidth="2.5"
+                                    fill="none"
+                                    strokeLinecap="round"
+                                />
+                                <path
+                                    d="M22 22 L 28 27 L 33 20"
+                                    stroke="black"
+                                    strokeWidth="2.5"
+                                    fill="none"
+                                    strokeLinecap="round"
+                                    strokeLinejoin="round"
+                                />
+                            </svg>
+                            <span
+                                className="text-xl md:text-2xl transform -rotate-3"
+                                style={{ fontFamily: "'Caveat', cursive" }}
+                            >
+                                Join
+                            </span>
+                        </div>
+
+                        {/* Dark Discord button with logo and text */}
+                        <a
+                            href="https://discord.gg/Y7W57ccR"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="neo-button px-6 py-3 bg-[#1A1A1A] flex items-center justify-center gap-2 hover:bg-[#2A2A2A] transition-colors h-14 md:h-16"
+                        >
+                            <img src="/discordgg.svg" alt="Discord" className="h-8 md:h-10 brightness-0 invert" />
+                            <span className="text-white font-bold text-xl md:text-2xl tracking-wide normal-case">Discord.gg</span>
+                        </a>
+                    </div>
                 </div>
             </div>
 

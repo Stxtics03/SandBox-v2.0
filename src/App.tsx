@@ -6,6 +6,7 @@ import Tracks from './components/Tracks';
 import Schedule from './components/Schedule';
 import FAQ from './components/FAQ';
 import Venue from './components/Venue';
+import Gallery from './components/Gallery';
 import Footer from './components/Footer';
 
 const App: React.FC = () => {
@@ -31,6 +32,7 @@ const App: React.FC = () => {
           <About />
           <Tracks />
           <Schedule />
+          <Gallery />
           {/* Blue Pixelated Banner */}
           <div className="pixel-bg-blue py-8 border-y-6 border-black mt-20"></div>
           <FAQ />
