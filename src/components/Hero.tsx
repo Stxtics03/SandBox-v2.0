@@ -62,7 +62,7 @@ const Hero: React.FC = () => {
 
                         {/* Black Devfolio button */}
                         <a
-                            href="https://org.devfolio.co/aegis-sandbox-v"
+                            href="https://aegis-sandbox-v.devfolio.co/overview?slug=aegis-sandbox-v.devfolio.co"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="neo-button px-6 py-3 bg-black flex items-center justify-center hover:bg-gray-800 transition-colors h-14 md:h-16"
