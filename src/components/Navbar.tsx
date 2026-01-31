@@ -11,6 +11,9 @@ const Navbar: React.FC = () => {
     { name: 'About', href: '#about' },
     { name: 'Tracks', href: '#tracks' },
     { name: 'Schedule', href: '#schedule' },
+    { name: 'Gallery', href: '#gallery' },
+    { name: 'FAQ', href: '#faq' },
+    { name: 'Venue', href: '#venue' },
   ];
 
   return (
