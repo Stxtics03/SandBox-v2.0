@@ -11,6 +11,9 @@ const Navbar: React.FC = () => {
     { name: 'About', href: '#about' },
     { name: 'Tracks', href: '#tracks' },
     { name: 'Schedule', href: '#schedule' },
+    { name: 'Gallery', href: '#gallery' },
+    { name: 'FAQ', href: '#faq' },
+    { name: 'Venue', href: '#venue' },
   ];
 
   return (
@@ -31,7 +34,7 @@ const Navbar: React.FC = () => {
               {link.name}
             </a>
           ))}
-          <a href="/brochure.pdf" download="SB_Brochure_for_Sponsors_26.pdf" className="neo-button text-sm bg-blue-300">
+          <a href="/sandbox_v2.0.pdf" download="SandBox_v2.0_Brochure.pdf" className="neo-button text-sm bg-blue-300">
             Brochure
           </a>
         </div>

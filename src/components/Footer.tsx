@@ -30,7 +30,7 @@ const Footer: React.FC = () => {
                             </p>
                         </div>
                         <div className="flex gap-4 text-gray-400 text-sm font-medium">
-                            <a href="#" className="hover:text-white transition-colors">Discord</a>
+                            <a href="https://discord.gg/Y7W57ccR" target="_blank" rel="noopener noreferrer" className="hover:text-white transition-colors">Discord</a>
                             <a href="https://www.instagram.com/dsce_cscy/" className="hover:text-white transition-colors">Instagram</a>
                             <a href="https://www.linkedin.com/company/aegis-cs-cyber-dsce/" className="hover:text-white transition-colors">LinkedIn</a>
                         </div>
