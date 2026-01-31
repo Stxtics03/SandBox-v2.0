@@ -3,7 +3,7 @@ import logo from '../assets/logo.png';
 
 const Hero: React.FC = () => {
     return (
-        <section id="hero" className="min-h-screen flex flex-col pt-20 border-b-4 border-black bg-[#fffbeb] relative">
+        <section id="hero" className="min-h-screen flex flex-col pt-28 border-b-4 border-black bg-[#fffbeb] relative">
             <div className="container mx-auto px-4 text-center flex-grow flex flex-col justify-center">
 
                 <div className="mb-6 inline-block rotate-[-2deg]">
