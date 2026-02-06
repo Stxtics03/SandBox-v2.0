@@ -28,7 +28,7 @@ const About: React.FC = () => {
                         <div className="neo-box p-4 md:p-6 bg-[#FF66C4] flex items-center gap-4">
                             <Zap size={48} strokeWidth={2.5} />
                             <div>
-                                <h3 className="text-2xl font-black uppercase">$5,000+ Prizes</h3>
+                                <h3 className="text-2xl font-black uppercase">₹50,000+ Prizes</h3>
                                 <p className="font-bold">Rewards for the most innovative hacks.</p>
                             </div>
                         </div>
