@@ -107,7 +107,7 @@ const Hero: React.FC = () => {
 
                         {/* Dark Discord button with logo and text */}
                         <a
-                            href="https://discord.gg/Y7W57ccR"
+                            href="https://discord.gg/NkdPRp8RGm"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="neo-button px-6 py-3 bg-[#1A1A1A] flex items-center justify-center gap-2 hover:bg-[#2A2A2A] transition-colors h-14 md:h-16"
