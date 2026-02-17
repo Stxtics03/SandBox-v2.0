@@ -4,28 +4,88 @@ import logo from '../assets/logo.png';
 const Hero: React.FC = () => {
     return (
         <section id="hero" className="min-h-screen flex flex-col pt-20 border-b-4 border-black bg-[#fffbeb] relative">
-            <div className="container mx-auto px-4 text-center flex-grow flex flex-col justify-center py-4">
 
-                <div className="mb-4 inline-block rotate-[-2deg]">
+            <div className="container mx-auto px-4 text-center flex-grow flex flex-col justify-center py-2">
+
+                {/* Date Badge */}
+                <div className="mb-6 inline-block rotate-[-2deg] animate-fade-in-up delay-1">
                     <span className="bg-[#FF66C4] border-4 border-black px-5 py-1.5 text-lg md:text-xl font-black shadow-[5px_5px_0px_0px_rgba(0,0,0,1)]">
                         MAR 7-8, 2026
                     </span>
                 </div>
 
-                <div className="flex justify-center mb-5">
+                {/* Sandbox Logo */}
+                <div className="flex justify-center mb-3 animate-fade-in delay-2">
                     <img
                         src={logo}
                         alt="Sandbox Logo"
-                        className="w-full max-w-xs md:max-w-md border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:rotate-1 transition-transform duration-200"
+                        className="w-full max-w-xs md:max-w-sm border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] hover:rotate-1 transition-transform duration-200"
                     />
                 </div>
 
-                <p className="text-base md:text-xl font-bold max-w-2xl mx-auto mb-6 bg-white border-2 border-black p-3 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)]">
-                    24 Hours of Creation, Collaboration, and Chaos. <br />
-                    Build the future in the Sandbox.
-                </p>
+                {/* Title Sponsor Section - Center (Bigger) */}
+                <div className="flex justify-center mb-4 animate-fade-in delay-3">
+                    <div className="relative bg-white border-4 border-black px-8 py-3 shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-flex flex-col items-center gap-2 animate-pulse-glow mx-2">
+                        {/* Radiating pixel particles — edges */}
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        <span className="pixel-particle" /><span className="pixel-particle" />
+                        {/* Corner long-range small particles */}
+                        <span className="pixel-particle sm" /><span className="pixel-particle sm" />
+                        <span className="pixel-particle sm" /><span className="pixel-particle sm" />
+                        <span className="pixel-particle sm" /><span className="pixel-particle sm" />
+                        <span className="pixel-particle sm" /><span className="pixel-particle sm" />
 
-                <div className="flex flex-col md:flex-row gap-6 justify-center items-center">
+                        {/* Animated "We Proudly Present" text */}
+                        <span className="sponsor-intro-text text-lg">
+                            We Proudly Present The Title Sponsor Of This Hackathon
+                        </span>
+
+                        <img
+                            src="/title-sponser.png"
+                            alt="HackerSchool - Title Sponsor"
+                            className="h-14 md:h-24 object-contain hover:scale-105 transition-transform duration-300 animate-fade-in delay-3500"
+                        />
+                    </div>
+                </div>
+
+                {/* Tagline Row with Sponsors: DERBI (Left) - Tagline (Center) - Sagar (Right) */}
+                <div className="flex flex-col md:flex-row justify-center items-center gap-4 md:gap-8 mb-1 w-full max-w-6xl mx-auto px-4">
+                    {/* DERBI Logo - Left */}
+                    <div className="order-2 md:order-1 animate-fade-in delay-4000">
+                        <img
+                            src="/DERBI.png"
+                            alt="DERBI Foundation"
+                            className="h-12 md:h-20 object-contain hover:scale-105 transition-transform duration-300 drop-shadow-sm"
+                        />
+                    </div>
+
+                    {/* Tagline - Center */}
+                    <p className="order-1 md:order-2 text-sm md:text-base font-bold max-w-lg mx-auto bg-white border-2 border-black p-2 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] animate-fade-in delay-4">
+                        24 Hours of Creation, Collaboration, and Chaos. <br />
+                        Build the future in the Sandbox.
+                    </p>
+
+                    {/* Sagar Logo - Right */}
+                    <div className="order-3 md:order-3 animate-fade-in delay-4000">
+                        <img
+                            src="/Sagar_Logo.png"
+                            alt="Sagar Hospitals"
+                            className="h-12 md:h-20 object-contain hover:scale-105 transition-transform duration-300 drop-shadow-sm"
+                        />
+                    </div>
+                </div>
+
+                {/* CTA Buttons */}
+                <div className="flex flex-col md:flex-row gap-2 justify-center items-center animate-fade-in-up delay-5">
                     {/* Apply with Devfolio - with cursive text and arrow */}
                     <div className="relative flex flex-col items-center">
                         {/* Cursive text + arrow above button */}
@@ -65,7 +125,7 @@ const Hero: React.FC = () => {
                             href="https://aegis-sandbox-v.devfolio.co/overview?slug=aegis-sandbox-v.devfolio.co"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="neo-button px-6 py-3 bg-black flex items-center justify-center hover:bg-gray-800 transition-colors h-14 md:h-16"
+                            className="neo-button px-6 py-3 bg-black flex items-center justify-center hover:bg-gray-800 transition-colors h-12 md:h-14"
                         >
                             <img src="/Devfolio_Logo-Black.png" alt="Devfolio" className="h-7 md:h-9 brightness-0 invert" />
                         </a>
@@ -110,7 +170,7 @@ const Hero: React.FC = () => {
                             href="https://discord.gg/NkdPRp8RGm"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="neo-button px-6 py-3 bg-[#1A1A1A] flex items-center justify-center gap-2 hover:bg-[#2A2A2A] transition-colors h-14 md:h-16"
+                            className="neo-button px-6 py-3 bg-[#1A1A1A] flex items-center justify-center gap-2 hover:bg-[#2A2A2A] transition-colors h-12 md:h-14"
                         >
                             <img src="/discordgg.svg" alt="Discord" className="h-8 md:h-10 brightness-0 invert" />
                             <span className="text-white font-bold text-xl md:text-2xl tracking-wide normal-case">Discord.gg</span>
@@ -119,7 +179,7 @@ const Hero: React.FC = () => {
                 </div>
             </div>
 
-            <div className="w-full overflow-hidden border-t-4 border-black mt-6 pixel-bg-yellow">
+            <div className="w-full overflow-hidden border-t-4 border-black mt-1 pixel-bg-yellow">
                 <div className="whitespace-nowrap py-3 animate-marquee font-black text-xl">
                     BUILD • BREAK • CREATE • SANDBOX • HACKATHON • BUILD • BREAK • CREATE • SANDBOX • HACKATHON • BUILD • BREAK • CREATE • SANDBOX • HACKATHON •
                 </div>
