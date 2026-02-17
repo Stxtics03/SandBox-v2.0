@@ -34,7 +34,7 @@ const Navbar: React.FC = () => {
               {link.name}
             </a>
           ))}
-          <a href="/sandbox_v2.0.pdf" download="SandBox_v2.0_Brochure.pdf" className="neo-button text-sm bg-blue-300">
+          <a href="/brochure.pdf" download="SandBox_v2.0_Brochure.pdf" className="neo-button text-sm bg-blue-300">
             Brochure
           </a>
         </div>
