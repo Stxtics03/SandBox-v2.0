@@ -29,8 +29,8 @@ const FAQ: React.FC = () => {
         <section id="faq" className="py-20 bg-[#fffbeb] border-t-4 border-black">
             <div className="container mx-auto px-4 max-w-4xl">
                 <div className="text-center mb-12">
-                    <h2 className="inline-block text-4xl md:text-7xl font-black uppercase tracking-tighter">
-                        <span className="bg-white px-6 py-3 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block transform rotate-1 hover:rotate-0 transition-transform">
+                    <h2 className="inline-block text-3xl md:text-7xl font-black uppercase tracking-tighter">
+                        <span className="bg-white px-6 py-3 border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block transform rotate-1 hover:rotate-0 transition-transform">
                             FAQ
                         </span>
                     </h2>

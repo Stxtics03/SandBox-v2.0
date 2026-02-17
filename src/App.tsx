@@ -25,7 +25,7 @@ const App: React.FC = () => {
       </div>
 
       {/* Main Content Wrapper to prevent overlap */}
-      <div className="lg:mx-8">
+      <div className="lg:mx-8 px-0">
         <Navbar />
         <main>
           <Hero />

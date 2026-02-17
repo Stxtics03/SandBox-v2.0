@@ -34,7 +34,7 @@ const Gallery: React.FC = () => {
             <div className="container mx-auto px-4 mb-8">
                 <div className="text-center">
                     <h2 className="inline-block text-3xl md:text-5xl font-black uppercase tracking-tighter transform -rotate-1">
-                        <span className="bg-[#FF66C4] px-6 py-3 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block">
+                        <span className="bg-[#FF66C4] px-4 md:px-6 py-2 md:py-3 border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block">
                             Gallery
                         </span>
                     </h2>

@@ -50,12 +50,12 @@ const Schedule: React.FC = () => {
                 {/* Neobrutalist Title */}
                 <div className="text-center mb-12">
                     <h2 className="inline-block text-3xl md:text-7xl font-black uppercase tracking-tighter">
-                        <span className="bg-[#FEF08A] px-6 py-3 border-4 border-black shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block transform -rotate-2 hover:rotate-0 transition-transform">
+                        <span className="bg-[#FEF08A] px-4 md:px-6 py-2 md:py-3 border-4 border-black shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[8px_8px_0px_0px_rgba(0,0,0,1)] inline-block transform -rotate-2 hover:rotate-0 transition-transform text-2xl md:text-7xl">
                             Hackathon
                         </span>
-                        <span className="ml-4 relative">
+                        <span className="ml-2 md:ml-4 relative text-2xl md:text-7xl">
                             Schedule
-                            <div className="absolute -bottom-2 left-0 w-full h-2 bg-black"></div>
+                            <div className="absolute -bottom-1 md:-bottom-2 left-0 w-full h-1 md:h-2 bg-black"></div>
                         </span>
                     </h2>
                 </div>
@@ -84,7 +84,7 @@ const Schedule: React.FC = () => {
                 {/* Timeline */}
                 <div className="relative max-w-5xl mx-auto">
                     {/* Thick Brutalist Spine */}
-                    <div className="absolute left-6 md:left-1/2 md:transform md:-translate-x-1/2 w-2 bg-black h-full top-0" />
+                    <div className="absolute left-4 md:left-1/2 md:transform md:-translate-x-1/2 w-2 bg-black h-full top-0" />
 
                     <div className="flex flex-col gap-8">
                         {timelineEvents.map((event, index) => {
@@ -97,7 +97,7 @@ const Schedule: React.FC = () => {
                                     className={`relative flex items-stretch ${isLeft ? 'md:flex-row' : 'md:flex-row-reverse'} flex-row`}
                                 >
                                     {/* Brutalist Node */}
-                                    <div className="absolute left-6 md:left-1/2 transform -translate-x-1/2 z-10">
+                                    <div className="absolute left-4 md:left-1/2 transform -translate-x-1/2 z-10">
                                         <div className={`
                                             w-14 h-14 md:w-16 md:h-16 flex items-center justify-center
                                             border-4 border-black
@@ -131,7 +131,7 @@ const Schedule: React.FC = () => {
 
                                     {/* Content Card - NEOBRUTALIST */}
                                     <div className={`
-                                        ml-20 md:ml-0 md:w-5/12
+                                        ml-12 md:ml-0 md:w-5/12
                                         ${isLeft ? 'md:mr-auto md:pr-16' : 'md:ml-auto md:pl-16'}
                                     `}>
                                         <div className={`

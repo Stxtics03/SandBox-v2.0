@@ -55,9 +55,9 @@ const Tracks: React.FC = () => {
     ];
 
     return (
-        <section id="tracks" className="pt-20 bg-[#FFFBEB]">
+        <section id="tracks" className="pt-10 md:pt-20 bg-[#FFFBEB]">
             <div className="container mx-auto px-4">
-                <h2 className="section-title bg-[#FFDE59] mb-8 md:mb-12">Security Tracks</h2>
+                <h2 className="section-title bg-[#FFDE59] mb-8 md:mb-12 text-2xl md:text-4xl lg:text-5xl">Security Tracks</h2>
 
                 <div className="grid md:grid-cols-2 gap-8">
                     {tracks.map((track, index) => (

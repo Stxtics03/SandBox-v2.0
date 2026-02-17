@@ -199,10 +199,9 @@ body {
   overflow: hidden;
   white-space: nowrap;
   border-right: 3px solid #000;
-  font-size: 0.7rem;
   font-weight: 900;
   text-transform: uppercase;
-  letter-spacing: 0.18em;
+  letter-spacing: normal;
   color: #444;
   background: linear-gradient(90deg, #444 40%, #FFDE59 50%, #FF66C4 55%, #444 60%);
   background-size: 200% auto;
@@ -219,7 +218,6 @@ body {
 
 @media (min-width: 768px) {
   .sponsor-intro-text {
-    font-size: 0.85rem;
     letter-spacing: 0.2em;
   }
 }

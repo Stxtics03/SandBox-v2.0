@@ -49,22 +49,31 @@ const Navbar: React.FC = () => {
       </div>
 
       {/* Mobile Menu */}
-      {isOpen && (
-        <div className="md:hidden border-t-2 border-black bg-white absolute w-full">
-          <div className="flex flex-col p-4 space-y-4 text-center">
-            {links.map((link) => (
-              <a
-                key={link.name}
-                href={link.href}
-                className="text-2xl border-b border-gray-200 pb-2 hover:bg-yellow-200"
-                onClick={() => setIsOpen(false)}
-              >
-                {link.name}
-              </a>
-            ))}
-          </div>
+      <div
+        className={`md:hidden fixed inset-x-0 top-[60px] bg-[#fffbeb] border-b-4 border-black transition-all duration-300 ease-in-out z-40 ${isOpen ? 'translate-y-0 opacity-100' : '-translate-y-full opacity-0 pointer-events-none'
+          }`}
+      >
+        <div className="flex flex-col p-6 space-y-4 text-center">
+          {links.map((link) => (
+            <a
+              key={link.name}
+              href={link.href}
+              className="text-2xl font-black uppercase hover:bg-[#FFDE59] transition-colors py-2 border-2 border-transparent hover:border-black"
+              onClick={() => setIsOpen(false)}
+            >
+              {link.name}
+            </a>
+          ))}
+          <a
+            href="/brochure.pdf"
+            download="SandBox_v2.0_Brochure.pdf"
+            className="neo-button bg-blue-300 text-xl py-3 mt-4"
+            onClick={() => setIsOpen(false)}
+          >
+            Brochure
+          </a>
         </div>
-      )}
+      </div>
     </nav>
   );
 };
