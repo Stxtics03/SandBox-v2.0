@@ -13,12 +13,13 @@ interface TimelineEvent {
 const Schedule: React.FC = () => {
     const timelineEvents: TimelineEvent[] = [
         { date: '01', month: 'Feb', year: 2026, title: 'Registrations', subtitle: 'Begin', color: 'yellow' },
-        { date: '22', month: 'Feb', year: 2026, title: 'Registrations', subtitle: 'Ends', color: 'blue' },
-        { date: '26', month: 'Feb', year: 2026, title: 'Release of', subtitle: 'Finalized list of', extra: 'Participants', color: 'yellow' },
-        { date: '05', month: 'Mar', year: 2026, title: 'GlitchCraft', subtitle: 'Day 1', extra: 'Tech Cultural Fest', color: 'blue' },
-        { date: '06', month: 'Mar', year: 2026, title: 'GlitchCraft', subtitle: 'Day 2', extra: 'Tech Cultural Fest', color: 'yellow' },
-        { date: '07', month: 'Mar', year: 2026, title: 'SandBox', subtitle: 'Day 1', extra: 'Hackathon', color: 'blue' },
-        { date: '08', month: 'Mar', year: 2026, title: 'SandBox', subtitle: 'Day 2', extra: 'Hackathon', color: 'yellow' },
+        { date: '22', month: 'Feb', year: 2026, title: 'Registrations', subtitle: 'Ends', extra: '(Extended till 28th Feb)', color: 'blue' },
+        { date: '28', month: 'Feb', year: 2026, title: 'Extended', subtitle: 'Registrations Ends', color: 'yellow' },
+        { date: '01', month: 'Mar', year: 2026, title: 'Release of', subtitle: 'Finalized list of', extra: 'Participants', color: 'blue' },
+        { date: '05', month: 'Mar', year: 2026, title: 'GlitchCraft', subtitle: 'Day 1', extra: 'Tech Cultural Fest', color: 'yellow' },
+        { date: '06', month: 'Mar', year: 2026, title: 'GlitchCraft', subtitle: 'Day 2', extra: 'Tech Cultural Fest', color: 'blue' },
+        { date: '07', month: 'Mar', year: 2026, title: 'SandBox', subtitle: 'Day 1', extra: 'Hackathon', color: 'yellow' },
+        { date: '08', month: 'Mar', year: 2026, title: 'SandBox', subtitle: 'Day 2', extra: 'Hackathon', color: 'blue' },
     ];
 
     const now = new Date();

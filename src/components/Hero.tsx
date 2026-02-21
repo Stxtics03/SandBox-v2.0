@@ -3,9 +3,62 @@ import logo from '../assets/logo.png';
 
 const Hero: React.FC = () => {
     return (
-        <section id="hero" className="min-h-screen flex flex-col pt-16 md:pt-20 border-b-4 border-black bg-[#fffbeb] relative">
+        <section id="hero" className="min-h-screen flex flex-col pt-16 md:pt-20 border-b-4 border-black bg-[#fffbeb] relative w-full overflow-hidden">
 
-            <div className="container mx-auto px-4 text-center flex-grow flex flex-col justify-center py-4 md:py-2">
+            {/* Extended Deadline - Pure Typography Neobrutalist */}
+            <div className="absolute top-28 right-0 md:top-32 md:right-8 z-30 animate-[wiggle_4s_ease-in-out_infinite] hover:animate-none transform hover:-translate-y-1 hover:translate-x-1 transition-transform duration-200">
+                <style>{`
+                    @keyframes wiggle {
+                        0%, 90%, 100% { transform: rotate(0deg); }
+                        92% { transform: rotate(-5deg) scale(1.05); }
+                        94% { transform: rotate(4deg) scale(1.05); }
+                        96% { transform: rotate(-3deg) scale(1.05); }
+                        98% { transform: rotate(2deg) scale(1.05); }
+                    }
+                    @keyframes path-wiggle {
+                        0%, 100% { transform: rotate(0deg) scale(1); }
+                        25% { transform: rotate(2deg) scale(1.02); }
+                        75% { transform: rotate(-2deg) scale(0.98); }
+                    }
+                `}</style>
+
+                {/* Left Arrow Pointing In (Now Pink) */}
+                <div className="absolute -left-16 top-4 md:-left-24 md:-top-4 w-16 md:w-20 text-[#FF66C4] animate-[path-wiggle_2s_ease-in-out_infinite] opacity-80 md:opacity-100 hidden sm:block pointer-events-none">
+                    <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="transform rotate-[30deg]">
+                        <path d="M10,80 Q30,20 80,40" />
+                        <path d="M60,20 L80,40 L60,60" />
+                    </svg>
+                </div>
+
+                <div className="bg-white border-[3px] md:border-4 border-black p-3 md:p-5 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible">
+
+                    {/* The main typographic block */}
+                    <div className="flex flex-col relative z-10 font-black leading-[0.85] tracking-tighter text-right uppercase">
+                        <span className="text-3xl md:text-5xl text-black">
+                            Deadline
+                        </span>
+                        <span className="text-4xl md:text-6xl text-[#FFDE59]" style={{ WebkitTextStroke: '2px black' }}>
+                            Extended
+                        </span>
+                        <span className="text-2xl md:text-4xl text-black mt-1">
+                            Till 28th<span className="text-[#FF66C4]">.</span>
+                        </span>
+                    </div>
+
+                    {/* Action sub-block attached to the bottom */}
+                    <div className="absolute -bottom-4 -left-4 md:-bottom-5 md:-left-6 bg-black text-white px-3 md:px-4 py-1.5 md:py-2 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[4px_4px_0px_0px_rgba(255,102,196,1)]">
+                        <span className="font-bold text-xs md:text-sm uppercase tracking-widest block animate-pulse">
+                            Hurry Up & Register
+                        </span>
+                    </div>
+
+                    {/* Brutalist accents */}
+                    <div className="absolute top-2 left-2 w-2 h-2 bg-black rounded-full" />
+                    <div className="absolute top-2 right-2 w-2 h-2 bg-black rounded-full" />
+                </div>
+            </div>
+
+            <div className="container mx-auto px-4 text-center flex-grow flex flex-col justify-center py-4 md:py-2 relative z-10">
 
                 {/* Date Badge */}
                 <div className="mb-6 inline-block rotate-[-2deg] animate-fade-in-up delay-1">
