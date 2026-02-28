@@ -17,7 +17,7 @@ const Hero: React.FC = () => {
 
                 {/* Extended Deadline - Pure Typography Neobrutalist */}
                 {/* On mobile: in-flow between date badge and logo. On md+: absolutely positioned top-right */}
-                <div className="md:absolute md:top-8 md:right-8 z-30 animate-fade-in-up delay-2 md:scale-100 mb-2 md:mb-0 flex justify-center md:block scale-[0.85] sm:scale-90 md:scale-100">
+                <div className="md:absolute md:top-6 md:right-6 z-30 animate-fade-in-up delay-2 md:scale-90 lg:scale-95 xl:scale-100 mb-2 md:mb-0 flex justify-center md:block scale-[0.85] sm:scale-90">
                     <div className="animate-[wiggle_4s_ease-in-out_infinite] hover:animate-none transform hover:-translate-y-1 hover:translate-x-1 transition-transform duration-200">
                         <style>{`
                             @keyframes wiggle {
@@ -44,24 +44,24 @@ const Hero: React.FC = () => {
 
                         <a
                             href="/selected-participants"
-                            className="block bg-white border-[3px] md:border-4 border-black p-3 md:p-5 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible"
+                            className="block w-[min(92vw,460px)] lg:w-[520px] bg-white border-[3px] md:border-4 border-black p-3 md:p-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible"
                             aria-label="View final list of selected participants"
                         >
                             {/* The main typographic block */}
                             <div className="flex flex-col relative z-10 font-black leading-[0.85] tracking-tighter text-right uppercase">
-                                <span className="text-2xl sm:text-3xl md:text-5xl text-black">
+                                <span className="text-2xl sm:text-3xl md:text-3xl lg:text-4xl text-black">
                                     Final List
                                 </span>
-                                <span className="text-3xl sm:text-4xl md:text-6xl text-[#FFDE59]" style={{ WebkitTextStroke: '2px black' }}>
+                                <span className="text-3xl sm:text-4xl md:text-4xl lg:text-5xl text-[#FFDE59]" style={{ WebkitTextStroke: '2px black' }}>
                                     Participants
                                 </span>
-                                <span className="text-xl sm:text-2xl md:text-4xl text-black mt-1">
+                                <span className="text-xl sm:text-2xl md:text-2xl lg:text-3xl text-black mt-1">
                                     Out Soon<span className="text-[#FF66C4]">.</span>
                                 </span>
                             </div>
 
                             {/* Action sub-block attached to the bottom */}
-                            <div className="absolute -bottom-3 -left-3 md:-bottom-5 md:-left-6 bg-black text-white px-2 sm:px-3 md:px-4 py-1 sm:py-1.5 md:py-2 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[3px_3px_0px_0px_rgba(255,102,196,1)] md:shadow-[4px_4px_0px_0px_rgba(255,102,196,1)]">
+                            <div className="absolute -bottom-3 -left-3 md:-bottom-4 md:-left-5 bg-black text-white px-2 sm:px-3 md:px-3.5 py-1 sm:py-1.5 md:py-2 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[3px_3px_0px_0px_rgba(255,102,196,1)] md:shadow-[4px_4px_0px_0px_rgba(255,102,196,1)]">
                                 <span className="font-bold text-[10px] sm:text-xs md:text-sm uppercase tracking-widest block animate-pulse">
                                     Ctrl+F Your Team, Legend
                                 </span>
