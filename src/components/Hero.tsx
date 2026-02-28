@@ -56,7 +56,7 @@ const Hero: React.FC = () => {
                                     Participants
                                 </span>
                                 <span className="text-xl sm:text-2xl md:text-2xl lg:text-3xl text-black mt-1">
-                                    Out Soon<span className="text-[#FF66C4]">.</span>
+                                    Out Now!<span className="text-[#FF66C4]">.</span>
                                 </span>
                             </div>
 
