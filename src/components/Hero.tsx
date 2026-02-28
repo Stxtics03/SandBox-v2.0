@@ -17,7 +17,7 @@ const Hero: React.FC = () => {
 
                 {/* Extended Deadline - Pure Typography Neobrutalist */}
                 {/* On mobile: in-flow between date badge and logo. On md+: absolutely positioned top-right */}
-                <div className="md:absolute md:top-6 md:right-6 z-30 animate-fade-in-up delay-2 md:scale-90 lg:scale-95 xl:scale-100 mb-2 md:mb-0 flex justify-center md:block scale-[0.85] sm:scale-90">
+                <div className="md:absolute md:top-4 md:right-4 lg:right-6 z-30 animate-fade-in-up delay-2 md:scale-90 lg:scale-95 xl:scale-100 mb-2 md:mb-0 flex justify-center md:block scale-[0.85] sm:scale-90">
                     <div className="animate-[wiggle_4s_ease-in-out_infinite] hover:animate-none transform hover:-translate-y-1 hover:translate-x-1 transition-transform duration-200">
                         <style>{`
                             @keyframes wiggle {
@@ -35,8 +35,8 @@ const Hero: React.FC = () => {
                         `}</style>
 
                         {/* Pink Arrow - Hidden on mobile */}
-                        <div className="absolute -left-12 top-2 md:-left-24 md:-top-4 w-12 md:w-20 text-[#FF66C4] animate-[path-wiggle_2s_ease-in-out_infinite] hidden md:block pointer-events-none">
-                            <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="transform rotate-[30deg]">
+                        <div className="absolute -left-14 top-1 md:-left-20 md:-top-5 w-14 md:w-24 text-[#FF66C4] animate-[path-wiggle_2s_ease-in-out_infinite] hidden md:block pointer-events-none">
+                            <svg viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" className="transform rotate-[12deg]">
                                 <path d="M10,80 Q30,20 80,40" />
                                 <path d="M60,20 L80,40 L60,60" />
                             </svg>
@@ -44,7 +44,7 @@ const Hero: React.FC = () => {
 
                         <a
                             href="/selected-participants"
-                            className="block w-[min(92vw,460px)] lg:w-[520px] bg-white border-[3px] md:border-4 border-black p-3 md:p-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible"
+                            className="block w-[min(92vw,430px)] lg:w-[480px] bg-white border-[3px] md:border-4 border-black p-3 md:p-4 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible"
                             aria-label="View final list of selected participants"
                         >
                             {/* The main typographic block */}
@@ -61,8 +61,8 @@ const Hero: React.FC = () => {
                             </div>
 
                             {/* Action sub-block attached to the bottom */}
-                            <div className="absolute -bottom-3 -left-3 md:-bottom-4 md:-left-5 bg-black text-white px-2 sm:px-3 md:px-3.5 py-1 sm:py-1.5 md:py-2 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[3px_3px_0px_0px_rgba(255,102,196,1)] md:shadow-[4px_4px_0px_0px_rgba(255,102,196,1)]">
-                                <span className="font-bold text-[10px] sm:text-xs md:text-sm uppercase tracking-widest block animate-pulse">
+                            <div className="absolute bottom-2 left-3 md:bottom-3 md:left-4 bg-black text-white px-2 sm:px-3 md:px-3 py-1 sm:py-1.5 md:py-1.5 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[3px_3px_0px_0px_rgba(255,102,196,1)] md:shadow-[4px_4px_0px_0px_rgba(255,102,196,1)] max-w-[85%]">
+                                <span className="font-bold text-[10px] sm:text-xs md:text-xs uppercase tracking-widest block animate-pulse whitespace-nowrap">
                                     Ctrl+F Your Team, Legend
                                 </span>
                             </div>
