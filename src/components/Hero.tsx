@@ -42,31 +42,35 @@ const Hero: React.FC = () => {
                             </svg>
                         </div>
 
-                        <div className="bg-white border-[3px] md:border-4 border-black p-3 md:p-5 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible">
+                        <a
+                            href="/selected-participants"
+                            className="block bg-white border-[3px] md:border-4 border-black p-3 md:p-5 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] md:shadow-[10px_10px_0px_0px_rgba(0,0,0,1)] group cursor-pointer relative overflow-visible"
+                            aria-label="View final list of selected participants"
+                        >
                             {/* The main typographic block */}
                             <div className="flex flex-col relative z-10 font-black leading-[0.85] tracking-tighter text-right uppercase">
                                 <span className="text-2xl sm:text-3xl md:text-5xl text-black">
-                                    Deadline
+                                    Final List
                                 </span>
                                 <span className="text-3xl sm:text-4xl md:text-6xl text-[#FFDE59]" style={{ WebkitTextStroke: '2px black' }}>
-                                    Extended
+                                    Participants
                                 </span>
                                 <span className="text-xl sm:text-2xl md:text-4xl text-black mt-1">
-                                    Till 28th<span className="text-[#FF66C4]">.</span>
+                                    Out Soon<span className="text-[#FF66C4]">.</span>
                                 </span>
                             </div>
 
                             {/* Action sub-block attached to the bottom */}
                             <div className="absolute -bottom-3 -left-3 md:-bottom-5 md:-left-6 bg-black text-white px-2 sm:px-3 md:px-4 py-1 sm:py-1.5 md:py-2 transform -rotate-2 border-2 border-transparent group-hover:border-[#FFDE59] transition-colors shadow-[3px_3px_0px_0px_rgba(255,102,196,1)] md:shadow-[4px_4px_0px_0px_rgba(255,102,196,1)]">
                                 <span className="font-bold text-[10px] sm:text-xs md:text-sm uppercase tracking-widest block animate-pulse">
-                                    Hurry Up & Register
+                                    Ctrl+F Your Team, Legend
                                 </span>
                             </div>
 
                             {/* Brutalist accents */}
                             <div className="absolute top-2 left-2 w-2 h-2 bg-black rounded-full" />
                             <div className="absolute top-2 right-2 w-2 h-2 bg-black rounded-full" />
-                        </div>
+                        </a>
                     </div>
                 </div>
 

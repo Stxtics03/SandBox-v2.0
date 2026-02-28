@@ -5,15 +5,18 @@ import logo from '../assets/logo.png';
 
 const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const isParticipantsPage = window.location.pathname.startsWith('/selected-participants');
+  const homePrefix = isParticipantsPage ? '/#' : '#';
 
   const links = [
-    { name: 'Home', href: '#hero' },
-    { name: 'About', href: '#about' },
-    { name: 'Tracks', href: '#tracks' },
-    { name: 'Schedule', href: '#schedule' },
-    { name: 'Gallery', href: '#gallery' },
-    { name: 'FAQ', href: '#faq' },
-    { name: 'Venue', href: '#venue' },
+    { name: 'Home', href: `${homePrefix}hero` },
+    { name: 'About', href: `${homePrefix}about` },
+    { name: 'Tracks', href: `${homePrefix}tracks` },
+    { name: 'Schedule', href: `${homePrefix}schedule` },
+    { name: 'Gallery', href: `${homePrefix}gallery` },
+    { name: 'FAQ', href: `${homePrefix}faq` },
+    { name: 'Venue', href: `${homePrefix}venue` },
+    { name: 'Selected Teams', href: '/selected-participants' },
   ];
 
   return (
