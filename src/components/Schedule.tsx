@@ -222,7 +222,21 @@ const Schedule: React.FC = () => {
 
 // Countdown Timer Component
 const CountdownTimer: React.FC = () => {
-    const hackathonStart = new Date(2026, 2, 7, 11, 0, 0); // Mar 7, 2026 at 11:00 AM
+    const istOffsetMs = 5.5 * 60 * 60 * 1000;
+    // Fixed IST times so the switch happens exactly at 11:00 AM IST for all visitors.
+    const hackathonStartMs = Date.UTC(2026, 2, 7, 11, 0, 0) - istOffsetMs;
+    const hackathonEndMs = Date.UTC(2026, 2, 8, 11, 0, 0) - istOffsetMs;
+    const forcedMode = (() => {
+        const fromSearch = new URLSearchParams(window.location.search).get('timerMode');
+        if (fromSearch) return fromSearch;
+
+        const hash = window.location.hash || '';
+        const hashQueryIndex = hash.indexOf('?');
+        if (hashQueryIndex === -1) return null;
+
+        const hashQuery = hash.slice(hashQueryIndex + 1);
+        return new URLSearchParams(hashQuery).get('timerMode');
+    })();
 
     const [timeLeft, setTimeLeft] = useState({
         days: 0,
@@ -230,24 +244,81 @@ const CountdownTimer: React.FC = () => {
         minutes: 0,
         seconds: 0
     });
+    const [timerMode, setTimerMode] = useState<'countdown' | 'elapsed' | 'ended'>('countdown');
 
     useEffect(() => {
         const calculateTimeLeft = () => {
-            const now = new Date();
-            const difference = hackathonStart.getTime() - now.getTime();
+            const nowMs = Date.now();
 
-            if (difference > 0) {
+            if (forcedMode === 'countdown') {
+                const difference = Math.max(0, hackathonStartMs - nowMs);
+                setTimerMode('countdown');
                 setTimeLeft({
                     days: Math.floor(difference / (1000 * 60 * 60 * 24)),
                     hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
                     minutes: Math.floor((difference / 1000 / 60) % 60),
                     seconds: Math.floor((difference / 1000) % 60)
                 });
+                return false;
             }
+
+            if (forcedMode === 'elapsed') {
+                const elapsed = Math.max(0, nowMs - hackathonStartMs);
+                setTimerMode('elapsed');
+                setTimeLeft({
+                    days: Math.floor(elapsed / (1000 * 60 * 60 * 24)),
+                    hours: Math.floor((elapsed / (1000 * 60 * 60)) % 24),
+                    minutes: Math.floor((elapsed / 1000 / 60) % 60),
+                    seconds: Math.floor((elapsed / 1000) % 60)
+                });
+                return false;
+            }
+
+            if (forcedMode === 'ended') {
+                setTimerMode('ended');
+                setTimeLeft({ days: 1, hours: 0, minutes: 0, seconds: 0 });
+                return true;
+            }
+
+            if (nowMs < hackathonStartMs) {
+                const difference = hackathonStartMs - nowMs;
+                setTimerMode('countdown');
+                setTimeLeft({
+                    days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+                    hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
+                    minutes: Math.floor((difference / 1000 / 60) % 60),
+                    seconds: Math.floor((difference / 1000) % 60)
+                });
+                return false;
+            }
+
+            if (nowMs < hackathonEndMs) {
+                const elapsed = nowMs - hackathonStartMs;
+                setTimerMode('elapsed');
+                setTimeLeft({
+                    days: Math.floor(elapsed / (1000 * 60 * 60 * 24)),
+                    hours: Math.floor((elapsed / (1000 * 60 * 60)) % 24),
+                    minutes: Math.floor((elapsed / 1000 / 60) % 60),
+                    seconds: Math.floor((elapsed / 1000) % 60)
+                });
+                return false;
+            }
+
+            setTimerMode('ended');
+            setTimeLeft({
+                days: 1,
+                hours: 0,
+                minutes: 0,
+                seconds: 0
+            });
+            return true;
         };
 
         calculateTimeLeft();
-        const timer = setInterval(calculateTimeLeft, 1000);
+        const timer = setInterval(() => {
+            const ended = calculateTimeLeft();
+            if (ended) clearInterval(timer);
+        }, 1000);
         return () => clearInterval(timer);
     }, []);
 
@@ -257,16 +328,35 @@ const CountdownTimer: React.FC = () => {
         { value: timeLeft.minutes, label: 'Minutes' },
         { value: timeLeft.seconds, label: 'Seconds' }
     ];
+    const periodMessage =
+        timerMode === 'countdown'
+            ? 'Countdown to kickoff on March 7, 2026 at 11:00 AM IST.'
+            : timerMode === 'elapsed'
+                ? 'Welcome SandBox v2.0. The showdown has begun. Prove you are the best hacker in this Sandbox. All the best to all the participants.'
+                : 'Submissions to Sandbox v2.0 have been closed! See you again next time.';
 
     return (
         <div className="mt-16 text-center">
-            <h3 className="text-2xl md:text-3xl font-black uppercase mb-6 inline-block bg-black text-white px-4 py-2">
-                🚀 Hackathon Starts In
+            <h3
+                className={`text-2xl md:text-3xl font-black uppercase mb-6 inline-block px-4 py-2 ${timerMode === 'countdown' ? 'bg-black text-white' : 'bg-[#2596be] text-white'
+                    }`}
+            >
+                {timerMode === 'countdown'
+                    ? '🚀 Hackathon Starts In'
+                    : timerMode === 'elapsed'
+                        ? 'Welcome To SandBox v2.0'
+                        : '📩 Submission Window Closed'}
             </h3>
+            <p
+                className={`max-w-3xl mx-auto mb-6 font-bold border-2 border-black px-4 py-3 shadow-[4px_4px_0px_0px_rgba(0,0,0,1)] ${timerMode === 'countdown' ? 'bg-white text-gray-700' : timerMode === 'elapsed' ? 'bg-[#d9f0fb] text-[#1a365d]' : 'bg-green-100 text-green-900'
+                    }`}
+            >
+                {periodMessage}
+            </p>
             <div className="flex justify-center gap-3 md:gap-6 flex-wrap">
                 {timeUnits.map((unit, i) => (
                     <div key={i} className="bg-white border-4 border-black p-4 md:p-6 shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] min-w-[80px] md:min-w-[120px]">
-                        <div className="text-3xl md:text-5xl font-black text-[#FFDE59]">
+                        <div className={`text-3xl md:text-5xl font-black ${timerMode === 'countdown' ? 'text-[#FFDE59]' : 'text-[#2596be]'}`}>
                             {String(unit.value).padStart(2, '0')}
                         </div>
                         <div className="text-xs md:text-sm font-black uppercase mt-1 text-gray-600">
@@ -276,7 +366,7 @@ const CountdownTimer: React.FC = () => {
                 ))}
             </div>
             <p className="mt-6 font-bold text-gray-600">
-                March 7th, 2026 at 11:00 AM
+                Start: March 7, 2026, 11:00 AM IST | End: March 8, 2026, 11:00 AM IST
             </p>
 
             {/* Detailed Schedule */}

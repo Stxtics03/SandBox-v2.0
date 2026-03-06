@@ -1,6 +1,7 @@
 import React from 'react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
+import Sponsors from './components/Sponsors';
 import About from './components/About';
 import Tracks from './components/Tracks';
 import Schedule from './components/Schedule';
@@ -29,6 +30,7 @@ const App: React.FC = () => {
         <Navbar />
         <main>
           <Hero />
+          <Sponsors />
           <About />
           <Tracks />
           <Schedule />

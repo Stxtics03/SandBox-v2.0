@@ -573,3 +573,141 @@ body {
 .delay-4000 {
   animation-delay: 4.0s;
 }
+
+/* ===== Sponsors: Retro Pixel Arcade ===== */
+@keyframes sponsorFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes sponsorSweep {
+  from {
+    transform: translateX(-120%);
+  }
+
+  to {
+    transform: translateX(120%);
+  }
+}
+
+@keyframes railPulse {
+  0%,
+  100% {
+    opacity: 0.5;
+  }
+
+  50% {
+    opacity: 1;
+  }
+}
+
+.sponsor-tier {
+  --tier-accent: #FFDE59;
+  position: relative;
+  padding-top: 1.5rem;
+}
+
+.sponsor-tier::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 6px;
+  border: 1px solid #000;
+  background-image: repeating-linear-gradient(90deg, var(--tier-accent) 0 10px, #ffffff 10px 20px);
+  animation: railPulse 2s steps(2, end) infinite;
+}
+
+.sponsor-tier-main {
+  --tier-accent: #5CE1E6;
+}
+
+.sponsor-tier-title {
+  --tier-accent: #FF66C4;
+}
+
+.sponsor-tier-platinum {
+  --tier-accent: #a3b8d1;
+}
+
+.sponsor-tier-gold {
+  --tier-accent: #FFDE59;
+}
+
+.sponsor-tier-tag {
+  border: 2px solid #000;
+  box-shadow: 4px 4px 0 rgba(0, 0, 0, 1);
+}
+
+.sponsor-logo-slot {
+  position: relative;
+}
+
+.sponsor-logo-stage {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 520px);
+  background: #fff5cc;
+  border: 2px solid #000;
+  box-shadow: 5px 5px 0 rgba(0, 0, 0, 1);
+  padding: 0.8rem 0.6rem;
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.sponsor-logo-stage::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    linear-gradient(transparent 90%, rgba(0, 0, 0, 0.09) 90%),
+    linear-gradient(90deg, transparent 90%, rgba(0, 0, 0, 0.09) 90%);
+  background-size: 10px 10px;
+  opacity: 0.85;
+}
+
+.sponsor-logo-stage::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 26%;
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0));
+  animation: sponsorSweep 3.2s linear infinite;
+  z-index: 1;
+}
+
+.sponsor-logo-image {
+  z-index: 2;
+  animation: sponsorFloat 3.4s ease-in-out infinite;
+  transition: transform 180ms ease;
+}
+
+.sponsor-logo-stage:hover .sponsor-logo-image {
+  transform: scale(1.03);
+}
+
+@media (max-width: 767px) {
+  .sponsor-tier {
+    padding-top: 1.25rem;
+  }
+
+  .sponsor-tier::before {
+    height: 5px;
+  }
+
+  .sponsor-logo-stage {
+    width: min(100%, 420px);
+    padding: 0.55rem 0.4rem;
+  }
+}

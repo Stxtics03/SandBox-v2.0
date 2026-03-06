@@ -14,6 +14,7 @@ const Navbar: React.FC = () => {
     { name: 'Tracks', href: `${homePrefix}tracks` },
     { name: 'Schedule', href: `${homePrefix}schedule` },
     { name: 'Gallery', href: `${homePrefix}gallery` },
+    { name: 'Sponsors', href: `${homePrefix}sponsors` },
     { name: 'FAQ', href: `${homePrefix}faq` },
     { name: 'Venue', href: `${homePrefix}venue` },
     { name: 'Selected Teams', href: '/selected-participants' },
