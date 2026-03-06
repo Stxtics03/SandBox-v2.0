@@ -10,11 +10,11 @@ const Navbar: React.FC = () => {
 
   const links = [
     { name: 'Home', href: `${homePrefix}hero` },
+    { name: 'Sponsors', href: `${homePrefix}sponsors` },
     { name: 'About', href: `${homePrefix}about` },
     { name: 'Tracks', href: `${homePrefix}tracks` },
     { name: 'Schedule', href: `${homePrefix}schedule` },
     { name: 'Gallery', href: `${homePrefix}gallery` },
-    { name: 'Sponsors', href: `${homePrefix}sponsors` },
     { name: 'FAQ', href: `${homePrefix}faq` },
     { name: 'Venue', href: `${homePrefix}venue` },
     { name: 'Selected Teams', href: '/selected-participants' },
